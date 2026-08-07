@@ -1,0 +1,36 @@
+.botao-vermelho {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: red;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+  }
+
+
+  body, html {
+    margin: 0;
+    height: 125%;
+}
+
+body {
+    display: flex;         
+    justify-content: center; 
+    align-items: center;     
+}
+body {
+    background-image: url(../img/clouds-4k-730etvicfwa10vb0.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+   }
+   p {
+    color: aqua;
+    
+   }
